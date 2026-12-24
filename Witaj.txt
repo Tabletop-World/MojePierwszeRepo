@@ -1,0 +1,3 @@
+﻿Witaj w moim pierwszym repozytorium!
+To jest przykładowy plik tekstowy.
+Uczę się pracy z Git i GitHub.
