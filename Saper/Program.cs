@@ -12,10 +12,17 @@ class Program
         char[,] displayBoard = InitializeDisplayBoard(width, height);
 
         bool gameOver = false;
+        string message = "";
 
         while (!gameOver)
         {
             DisplayBoard(displayBoard);
+
+            if (message != "")
+            {
+                Console.WriteLine(message);
+                message = "";
+            }
 
             Console.WriteLine("Podaj współrzędne (x, y) do odkrycia (np. 2 3): ");
             string? line = Console.ReadLine();
@@ -57,12 +64,12 @@ class Program
                 }
                 else
                 {
-                    Console.WriteLine("Nieprawidłowe współrzędne. Spróbuj ponownie.");
+                    message = "Nieprawidłowe współrzędne. Spróbuj ponownie.";
                 }
             }
             else
             {
-                Console.WriteLine("Nieprawidłowe dane wejściowe. Spróbuj ponownie.");
+                message = "Nieprawidłowe dane wejściowe. Spróbuj ponownie.";
             }
         }
     }
