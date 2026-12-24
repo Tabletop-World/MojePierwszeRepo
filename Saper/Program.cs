@@ -18,7 +18,15 @@ class Program
             DisplayBoard(displayBoard);
 
             Console.WriteLine("Podaj współrzędne (x, y) do odkrycia (np. 2 3): ");
-            string[] input = Console.ReadLine().Split(' ');
+            string? line = Console.ReadLine();
+
+            if (line == null)
+            {
+                Console.WriteLine("Koniec danych wejściowych. Gra przerwana.");
+                break;
+            }
+
+            string[] input = line.Split(' ');
 
             if (input.Length == 2 && int.TryParse(input[0], out int x) && int.TryParse(input[1], out int y))
             {
