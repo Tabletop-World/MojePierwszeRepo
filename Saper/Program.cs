@@ -41,6 +41,8 @@ class Program
                 {
                     if (board[y, x] == '*')
                     {
+                        displayBoard[y, x] = '*';
+                        DisplayBoard(displayBoard);
                         Console.WriteLine("Boom! Koniec gry.");
                         gameOver = true;
                     }
@@ -57,6 +59,7 @@ class Program
 
                         if (CheckWin(displayBoard, bombCount))
                         {
+                            DisplayBoard(displayBoard);
                             Console.WriteLine("Gratulacje! Wygrałeś!");
                             gameOver = true;
                         }
