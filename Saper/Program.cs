@@ -33,7 +33,7 @@ class Program
                 break;
             }
 
-            string[] input = line.Split(' ');
+            string[] input = line.Split(' ', StringSplitOptions.RemoveEmptyEntries);
 
             if (input.Length == 2 && int.TryParse(input[0], out int x) && int.TryParse(input[1], out int y))
             {
